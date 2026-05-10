@@ -1,0 +1,9 @@
+team.yourdomain.com/
+├── .git/              Git 版本控制
+├── app/               业务逻辑
+├── config/            配置（不上传 Git）
+├── public/            【宝塔运行目录】
+│   ├── index.php      入口
+│   ├── assets/        样式图片
+├── storage/           上传文件（不上传）
+├── .gitignore         忽略文件（安全）
